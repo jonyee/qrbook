@@ -40,8 +40,8 @@
   <use href="#star" transform="translate(450 112) scale(2)"/>
   <path stroke="#f5c997" stroke-width="2" d="M329 112H400M500 112H571"/>
   <g text-anchor="middle" fill="#fff2d6" font-family="Georgia,serif">
-    <text x="450" y="300" font-size="120">Where the</text>
-    <text x="450" y="446" font-size="143" font-style="italic">Hills Sleep</text>
+    <text x="450" y="300" font-size="120">Your cover</text>
+    <text x="450" y="420" font-size="90" font-style="italic">will appear here</text>
   </g>
   <g fill="#ffc19c" opacity=".55">
     <path d="M0 567L159 582 97 586 288 602 0 592Z"/>
