@@ -1,6 +1,6 @@
 # qrbook
 
-Create a foldable card for an Amazon ebook gift. The app runs in your browser. It doesn't upload your cover, open the redemption link, or send your message to a server.
+Create a foldable ebook gift card for any store that provides a redemption link. The app runs in your browser. It doesn't upload your cover, open the redemption link, or send your message to a server.
 
 ## Build and open the app
 
@@ -18,9 +18,9 @@ For development, run `npm run dev`. Run `npm test` to check gift link handling a
 ## Make a card
 
 1. Choose a JPG, PNG, or WebP cover, drag it onto **Book cover**, or copy the image and press **Ctrl+V** on the page. On a Mac, press **Command+V**. Pasting another image replaces the cover without cropping it.
-2. Paste the redemption link from the Amazon gift email, not the book's store page. Anyone with the PDF or a photo of the QR code can read the link.
+2. In **Gift redemption link**, paste the link the recipient uses to claim the ebook, not the book's store page. Anyone with the PDF or a photo of the QR code can read the link.
 3. Enter a personal message or leave it blank to write one by hand.
-4. Choose **US Letter** or **A4**. In the **Inside** preview, compare the full link below the QR code with the one in your gift email. Review **Outside**, then select **Download PDF**.
+4. Choose **US Letter** or **A4**. In the **Inside** preview, compare the full link below the QR code with the redemption link from the store. Review **Outside**, then select **Download PDF**.
 
 ## Print and fold
 

@@ -29,7 +29,7 @@
       <form id="editor" novalidate>
         <div class="intro">
           <h1>Create an ebook gift</h1>
-          <p>Turn an Amazon gift link into a card you can print and fold.</p>
+          <p>Turn an ebook gift link from any store into a card you can print and fold.</p>
         </div>
         <div>
           <div class="row">
@@ -53,14 +53,14 @@
           <p class="error" id="cover-error" role="alert"></p>
         </div>
         <div>
-          <label for="link">Amazon gift link</label>
+          <label for="link">Gift redemption link</label>
           <div class="control">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M10 14l4-4M8 11l-3 3a4.25 4.25 0 0 0 6 6l3-3M16 13l3-3a4.25 4.25 0 0 0-6-6l-3 3"/>
             </svg>
-            <input id="link" type="url" placeholder="https://www.amazon.com/..." required autocomplete="off" spellcheck="false" aria-describedby="link-hint link-error" />
+            <input id="link" type="url" placeholder="https://example.com/redeem/..." required autocomplete="off" spellcheck="false" aria-describedby="link-hint link-error" />
           </div>
-          <p id="link-hint">Paste the redemption link from your gift email.</p>
+          <p id="link-hint">Paste the link to claim the gift, not the book's store page.</p>
           <p class="error" id="link-error" role="alert"></p>
         </div>
         <div>
@@ -126,7 +126,7 @@
     <dialog aria-labelledby="guide-title">
       <h2 id="guide-title">Printing guide</h2>
       <ol>
-        <li>Open the downloaded PDF. Compare the link below the QR code on page 2 with the one in your gift email.</li>
+        <li>Open the downloaded PDF. Compare the link below the QR code on page 2 with the redemption link from the store.</li>
         <li>Choose the same paper size you selected in qrbook.</li>
         <li>Set the orientation to <b>Landscape</b> and the scale to <b>Actual size</b> or <b>100%</b>.</li>
         <li>Print both pages on one sheet. Choose <b>Print on both sides</b> and <b>Flip on short edge</b>.</li>
