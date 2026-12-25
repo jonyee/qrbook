@@ -10,6 +10,7 @@
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.1",
     "@fontsource-variable/lora": "^5.3.1",
+    "@primer/octicons": "^19.44.0",
     "jspdf": "^4.2.1",
     "qrcode": "^1.5.4"
   },

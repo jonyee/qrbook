@@ -72,6 +72,24 @@ header { border-bottom: 1px solid #eae7ed; }
 }
 .brand { font-size: 30px; }
 .brand svg { width: 34px; height: 34px; color: var(--purple); }
+#guide { margin-left: auto; }
+.repo {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  margin-left: 10px;
+  border-radius: 10px;
+  color: inherit;
+}
+.repo::before {
+  content: "";
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url('@primer/octicons/build/svg/mark-github-24.svg') center / contain no-repeat;
+}
+.repo:hover { background: #f5f1ff; color: var(--purple); }
 
 main {
   display: grid;
@@ -220,6 +238,7 @@ li::marker { color: var(--purple); font-weight: 700; }
   .brand { font-size: 26px; }
   .brand svg { width: 28px; height: 28px; }
   #guide { padding: 8px 10px; font-size: 13px; }
+  .repo { margin-left: 4px; }
   #editor { display: contents; }
   .intro { grid-row: 1; }
   .intro p { margin-top: 6px; font-size: 15px; }
@@ -227,4 +246,8 @@ li::marker { color: var(--purple); font-weight: 700; }
   .switch button { padding: 8px 14px; }
   figcaption { margin-top: 15px; font-size: 13px; }
   input, textarea, select { font-size: 16px; }
+}
+
+@media (max-width: 340px) {
+  #guide svg { display: none; }
 }
